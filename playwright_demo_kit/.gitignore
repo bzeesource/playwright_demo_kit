@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+
+artifacts/videos/
+artifacts/traces/
+artifacts/screenshots/
+
+*.zip
+*.log
